@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NovaWeb | Premium Admin Paneli</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <nav class="navbar">
+
+<div class="logo">
+NOVAWEB
+</div>
+
+
+<div class="menu" id="menu">
+
+<a href="index.html">Ana Sayfa</a>
+
+<a href="siparis.html">Sipariş</a>
+
+<a href="takip.html">Takip</a>
+
+<a href="panel.html">Panel</a>
+
+<a href="destek.html">Destek</a>
+
+</div>
+
+
+<div class="menu-btn" id="menuBtn">
+
+☰
+
+</div>
+
+</nav>
+
+<div class="mouse-light"></div>
+
+<div class="blur blur1"></div>
+<div class="blur blur2"></div>
+
+
+<section class="hero">
+
+<h1>ADMİN PANELİ</h1>
+
+<h2>NovaWeb Yönetim Sistemi</h2>
+
+<p>
+Siparişleri, proje durumlarını ve teslim işlemlerini buradan yönetebilirsiniz.
+</p>
+
+</section>
+
+
+
+<section class="siparis-container">
+
+
+<div class="premium-kutu">
+
+<h2>Sipariş Bilgileri</h2>
+
+<input type="text"
+id="adminSiparisNo"
+placeholder="Sipariş Numarası">
+
+<input type="text"
+id="adminMusteri"
+placeholder="Müşteri Adı">
+
+</div>
+
+
+
+<div class="premium-kutu">
+
+<h2>Proje Durumu</h2>
+
+<select id="adminDurum">
+
+<option>Sipariş Oluşturuldu</option>
+
+<option>Tasarım Hazırlanıyor</option>
+
+<option>Kodlama Yapılıyor</option>
+
+<option>Testler Yapılıyor</option>
+
+<option>Dosyalar Hazırlanıyor</option>
+
+<option>Teslim Edildi</option>
+
+</select>
+
+</div>
+
+
+
+
+<div class="premium-kutu">
+
+<h2>Tamamlanma Yüzdesi</h2>
+
+<input type="range"
+id="yuzde"
+min="0"
+max="100"
+value="50">
+
+<p id="yuzdeYazi">
+
+%50 Tamamlandı
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="premium-kutu">
+
+<h2>Teslim Süresi</h2>
+
+<select>
+
+<option>24 Saat</option>
+
+<option>48 Saat</option>
+
+<option>3 Gün</option>
+
+<option>1 Hafta</option>
+
+<option>2 Hafta</option>
+
+</select>
+
+</div>
+
+
+
+
+
+<div class="premium-kutu">
+
+<h2>Müşteriye Bildirim Gönder</h2>
+
+<textarea
+
+id="bildirim"
+
+placeholder="Gönderilecek bildirimi yazınız."
+
+></textarea>
+
+</div>
+
+
+
+
+
+
+<div class="premium-kutu">
+
+<h2>Dosya Teslim Sistemi</h2>
+
+<p>
+
+index.html
+
+</p>
+
+<p>
+
+style.css
+
+</p>
+
+<p>
+
+script.js
+
+</p>
+
+<p>
+
+Admin Paneli
+
+</p>
+
+<p>
+
+Müşteri Paneli
+
+</p>
+
+<p>
+
+Sipariş Takip Sistemi
+
+</p>
+
+</div>
+
+
+
+
+
+<div class="premium-kutu">
+
+<h2>Premium Yönetim İşlemleri</h2>
+
+<button id="guncelle">
+
+PROJEYİ GÜNCELLE
+
+</button>
+
+
+<button id="teslim">
+
+PROJEYİ TESLİM ET
+
+</button>
+
+</div>
+
+
+
+
+
+<div class="premium-kutu">
+
+<h2>NovaWeb Premium Sistemi</h2>
+
+<p>✓ Premium Güvenlik</p>
+
+<p>✓ Premium Destek</p>
+
+<p>✓ Sipariş Takibi</p>
+
+<p>✓ Müşteri Paneli</p>
+
+<p>✓ Dosya Teslim Sistemi</p>
+
+<p>✓ Premium Bildirim Sistemi</p>
+
+</div>
+
+
+
+
+<a href="index.html">
+
+<button>
+
+ANA SAYFAYA DÖN
+
+</button>
+
+</a>
+
+
+
+</section>
+
+
+
+
+<footer>
+
+<h2>
+
+© 2026 NOVAWEB STUDIO
+
+</h2>
+
+<p>
+
+Premium Admin Yönetim Sistemi
+
+</p>
+
+</footer>
+
+
+
+<script src="admin.js"></script>
+<script src="menu.js"></script>
+</body>
+
+</html>
